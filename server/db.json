@@ -1,0 +1,45 @@
+{
+  "transactions": [
+    {
+      "id": 1774493313525,
+      "desc": "MANY THINGS",
+      "amount": "30000",
+      "type": "expenses",
+      "category": "Other",
+      "date": "2026-03-31"
+    },
+    {
+      "id": 1774493279368,
+      "desc": "OFFICE",
+      "amount": "50000",
+      "type": "income",
+      "category": "Other",
+      "date": "2026-03-31"
+    },
+    {
+      "id": 1774493207789,
+      "desc": "RENT ",
+      "amount": "20000",
+      "type": "savings",
+      "category": "Healthcare",
+      "date": "2026-03-31"
+    }
+  ],
+  "goals": [
+    {
+      "id": 1774493371491,
+      "current": 0,
+      "name": "BUY LEPTOP",
+      "target": "50000",
+      "category": "Savings",
+      "deadline": "2026-04-30"
+    }
+  ],
+  "settings": {
+    "name": "Alex",
+    "email": "alex@example.com",
+    "currency": "INR",
+    "theme": "dark",
+    "accentColor": "#06b6d4"
+  }
+}
